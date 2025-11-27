@@ -1,0 +1,2 @@
+# MANIFEST.in
+graft fasti/templates/hello_world
